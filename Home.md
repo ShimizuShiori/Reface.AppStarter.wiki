@@ -2,7 +2,7 @@
 
 It looks like *SpringBoot* , you can register your components to  **IOC/DI** container by **Attribute** .
 
-e.g.
+*EXAMPLE*
 
 ```csharp
 [Component]
@@ -21,7 +21,7 @@ The code above will register *SomeService* to **IOC/DI** container as *IService*
 It also provide a function that you can create a class for **Config** .
 *Reface.AppStarter* can read the *Config File* and map to your **Config Class**
 
-e.g.
+*EXAMPLE*
 
 ```csharp
 [Config("MyApp")]
@@ -56,3 +56,4 @@ public class SomeService : IService
     }
 }
 ```
+
